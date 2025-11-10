@@ -55,6 +55,10 @@ before the line
 
 for stabilizing SVD computation
 
+Modify `QLIB_PATH` in `train_gfn.py`
+
+`python train_gfn.py  --seed 0  --instrument csi300  --pool_capacity 50  --log_freq 500  --update_freq 64  --n_episodes 10000  --encoder_type gnn  --entropy_coef 0.01  --entropy_temperature 1.0  --mask_dropout_prob 1.0  --ssl_weight 1.0 --nov_weight 0.3  --weight_decay_type linear  --final_weight_ratio 0.0`
+
 
 
 With this new setup my IC increased from 0.486 to 0.566
